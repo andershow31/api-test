@@ -17,6 +17,8 @@ public class User {
 	private Integer id;
 	@Column(name = "nome", length = 200, nullable = false)//especifica qual a coluna
 	private String nome;
+	@Column(name = "username", length = 200, nullable = true)
+	private String userName;
 	@Column(name = "email", length = 200)
 	private String email;
 	@Column(name = "senha", columnDefinition = "TEXT", nullable = false)
@@ -35,6 +37,13 @@ public class User {
 	}
 	public void setNome(String nome) {
 		this.nome = nome;
+	}
+	
+	public String getUserName() {
+		return userName;
+	}
+	public void setUserName(String userName) {
+		this.userName = userName;
 	}
 	public String getEmail() {
 		return email;
